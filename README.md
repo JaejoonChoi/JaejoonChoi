@@ -5,7 +5,7 @@
 ----------
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&size=24&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=900&lines=Defect+%26+Anomaly+Detection+%7C+AI+Agent+%7C+Data+Mining;Department+of+Industrial+and+Management+Systems+Engineering" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&size=24&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=900&lines=Anomaly+Detection+%7C+AI+Agent+%7C+Data+Mining;Department+of+Industrial+and+Management+Systems+Engineering" alt="Typing SVG" />
 </p>
 
 <p>
