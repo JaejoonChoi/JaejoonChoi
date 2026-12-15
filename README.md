@@ -49,7 +49,7 @@
 <details>
 <summary>👁️🔬𖦏 Conditional Generation of Overlapping Mixed-type Wafer Bin Map Defects via Feature-wise Linear Modulation <strong>(Research)</strong></summary>
 
-- **Conditional Semantic Generation, Overlapping Defect Disentanglement, Feature-Wise Linear Modulation, Mixed-Type Wafer Bin Map. `Poster & Oral Presentation at Conference (Korean Institute of Industrial Engineers, Korea Data Mining Society)`**
+- **Conditional Semantic Generation, Overlapping Defect Disentanglement, Feature-Wise Linear Modulation, Mixed-Type Wafer Bin Map.**
 - The purpose of this study is to resolve the ambiguous prediction of overlapping regions in mixed-type wafer bin map (WBM) defects, thereby supporting precise engineering decision-making.
 - To address this, we propose the Wafer Conditional Generative Network (WCGN), a conditional generation framework that integrates Feature-wise Linear Modulation (FiLM) into a U-Net architecture to generate corresponding defect masks based on a target defect label.
 - In experiments utilizing the MixedWM38 dataset and a generated benchmark, the model achieved an Exact Match Ratio (EMR) of 97.85% and a mean Intersection over Union (mIoU) of 0.8725, demonstrating superior classification and segmentation performance over state-of-the-art baselines, even in overlapping defect environments.
@@ -77,14 +77,14 @@
 <details>
 <summary>⚡📉 Designing a KEPCO Power Data-Driven Energy Management Service: A Case Study of South Korea’s National Industrial Complex <strong>(Research)</strong></summary>
   
-- **Machine/Deep Learning, Energey Management, Data-Driven Service Information Design. `Awarded Grand Prize in the 2023 Gumi Industrial Complex Energy Self-Sufficiency Datathon (KEPCO)`, `Poster Presentation at Conference (Korean Institute of Industrial Engineers)` and `Published Journal Article (IEEE Access)`**
+- **Machine/Deep Learning, Energey Management, Data-Driven Service Information Design.**
 - EG(Eco Gumi)-Service: Integrated Platform for Energy Efficiency and Sustainable Energy Use
 - This study proposes a design and application plan for a data-driven intelligent Energy Management Service (EMS) tailored for tenant companies within South Korea's national industrial complex.
 - By collecting and analyzing large-scale electricity consumption data generated from various manufacturing facilities within the industrial complex provided by the Korea Electric Power Corporation (KEPCO), it proposes a system architecture designed to identify energy waste factors and optimize operational efficiency.
 - Based on KEPCO's electricity consumption data from small and medium-sized enterprises (SMEs) in the national industrial complex, we designed a Data-Driven Energy Management Service (DEMS) that clusters companies with similar consumption patterns using the Dynamic Time Warping (DTW) algorithm and builds customized electricity consumption prediction models for each cluster utilizing Long Short-Term Memory (LSTM) networks.
 - Evaluation of the developed LSTM-based prediction models revealed very low Mean Absolute Error (MAE) values of 0.068, 0.054, and 0.050 across the three clusters, respectively, demonstrating high accuracy and excellent performance in short-term electricity consumption forecasting.
 - By providing customized information such as real-time electricity forecasting, tariff warnings, and consumption comparisons with other companies within the same cluster, small and medium-sized manufacturing enterprises can proactively manage peak electricity demand and optimize operational efficiency. Ultimately, this allows them to achieve tangible business benefits, including substantial reductions in electricity bills and the prevention of unnecessary energy expenditures.
-- [Journal Article (IEEE Access)](https://ieeexplore.ieee.org/document/10820349)
+- [Journal Article](https://ieeexplore.ieee.org/document/10820349)
 
 </details>
 
@@ -148,7 +148,7 @@
 <details>
 <summary>🛡️🧬 CCGAFuzz: Curriculum-Guided Adaptive Fuzzing Framework <strong>(Research)</strong></summary>
 
-- **Curriculum-Guided Adaptive Fuzzing Framework Combining AFL++ with Adaptive Mutation and Optional LLM-Assisted Seed Generation. `Awarded Excellence Prize in the 2025 AI-Powered Vulnerability Discovery System Competition and Oral Presentation at Conference  (Korean Institute of Information Scientists and Engineers)`**
+- **Curriculum-Guided Adaptive Fuzzing Framework Combining AFL++ with Adaptive Mutation and Optional LLM-Assisted Seed Generation.**
 - We designed a three-phase progression strategy based on JSON validation success rates using Parse-Rate Driven Curriculum Learning.
 - We proposed EMA-Based Adaptive Mutation, a lightweight and real-time operator scheduling mechanism that learns mutations capable of discovering new paths.
 - We implemented Plateau Detection to automatically identify coverage stagnation and integrated optional LLM support to generate diverse initial seeds.
@@ -161,7 +161,7 @@
 <details>
 <summary>🎭📋🧭 Enhancing Recommender Systems through Amazon Sentiment-Aware Rating Recalibration <strong>(Research)</strong></summary>
 
-- **Recommendation System, Sentiment-Rating Recalibration & Analysis. `Poster Presentation at Conference (Korean Institute of Intelligent Systems)`**
+- **Recommendation System, Sentiment-Rating Recalibration & Analysis.**
 - The objective of this study is to enhance the accuracy and reliability of recommendation systems by addressing the discrepancy between user-provided ratings and the actual emotional context embedded in the review text.
 - To achieve this, we propose a methodology that utilizes the BERT-multilingual-uncased model to calculate sentiment ratings and confidence levels from review texts, and employs the text-specialized DeepCoNN model to find the optimal confidence threshold for rating recalibration.
 - Through experiments with various hyperparameter combinations, the model achieved its best performance with a Mean Squared Error (MSE) of 2.47 at a confidence threshold of 0.6 and a learning rate of 0.01, demonstrating an improvement over the existing Baseline model (MSE 2.56).
@@ -175,7 +175,7 @@
 <details>
 <summary>🎭📋✅ Optimal Data Selection from Amazon Sentiment-Rating Analysis for Improving Recommendation Systems <strong>(Research)</strong></summary>
 
-- **Recommendation System, Sentiment-Rating Analysis, Optimal Data Selection. `Poster Presentation at Conference (Korean Institute of Intelligent Systems)`**
+- **Recommendation System, Sentiment-Rating Analysis, Optimal Data Selection.**
 - The objective of this study is to propose a method for refining and selecting optimal training data based on sentiment-rating consistency to address the issue where discrepancies between review text sentiment and user ratings act as noise, degrading recommendation model performance.
 - To achieve this, we propose a methodology that classifies data into four groups (non-confidence, consistent, uncertain, inconsistent) based on the Manhattan distance and the confidence level of sentiment analysis results derived from the RoBERTa model, and evaluates performance by training the DeepCoNN model on various combinations of these groups.
 - Through experiments with various hyperparameter and data combinations, the model achieved the highest prediction accuracy with a Mean Squared Error (MSE) of 1.192 when trained exclusively on the 'uncertain' data group under the conditions of a 0.7 confidence threshold, a 0.001 learning rate, and a batch size of 64.
