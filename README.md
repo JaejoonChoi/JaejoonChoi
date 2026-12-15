@@ -44,7 +44,7 @@
 
 ## Featured Projects
 
-### Computer Vision AI Model & Application Industry Sector
+### Computer Vision
 
 <details>
 <summary>👁️🔬𖦏 Conditional Generation of Overlapping Mixed-type Wafer Bin Map Defects via Feature-wise Linear Modulation <strong>(Research)</strong></summary>
@@ -72,7 +72,7 @@
 </details>
 
 
-### Time-Series Analysis AI Model & Application Industry Sector
+### Anomaly Detection & Time-Series Analysis
 
 <details>
 <summary>⚡📉 Designing a KEPCO Power Data-Driven Energy Management Service: A Case Study of South Korea’s National Industrial Complex <strong>(Research)</strong></summary>
